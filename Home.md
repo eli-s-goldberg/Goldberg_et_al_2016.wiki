@@ -15,6 +15,4 @@ figures/decisionTreeVisualization/flare_reports folder. Once the index has been 
 in the index.html file contained within teh decisionTreeVisualization folder and run it. This should present the tree
 in all it's glory:)
 
-The database can be visualized here. 
-<script src="http://bl.ocks.org/PandaStabber/raw/70c6a71355380caa94a7/"></script>
-
+The database can be visualized LIVE [here](http://bl.ocks.org/PandaStabber/raw/70c6a71355380caa94a7/)
