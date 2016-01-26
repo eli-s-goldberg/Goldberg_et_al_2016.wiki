@@ -1,6 +1,6 @@
-Welcome!
+# Welcome!
 
-This model does some interesting things. It imports the developed database, converts it to dimensionless parameters, and
+This file does some interesting things. It imports the developed database, converts it to dimensionless parameters, and
 then trains a decision tree based on those features. Here it is important to remember that we're not evaluating the
 generic performance of the decision tree to predict the data outcome. We're using the decision tree as a method to
 quantitatively investigate and breakdown the data... to see if we can disentangle the relationship between physicochem-
@@ -16,3 +16,5 @@ in the index.html file contained within teh decisionTreeVisualization folder and
 in all it's glory:)
 
 The database can be visualized here. 
+<script src="http://bl.ocks.org/PandaStabber/raw/70c6a71355380caa94a7/"></script>
+
